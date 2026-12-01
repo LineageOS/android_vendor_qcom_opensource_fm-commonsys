@@ -62,7 +62,7 @@
     <string name="regional_band_entry_north_america">北美</string>
     <string name="regional_band_entry_europe">歐洲</string>
     <string name="regional_band_entry_japan">日本</string>
-    <string name="regional_band_entry_japan_wide">日本 (廣泛)</string>
+    <string name="regional_band_entry_japan_wide">日本（廣泛）</string>
     <string name="regional_band_entry_australia">澳洲</string>
     <string name="regional_band_entry_austria">奧地利</string>
     <string name="regional_band_entry_belgium">比利時</string>
@@ -97,6 +97,43 @@
     <string name="regional_band_entry_united_kingdom">英國</string>
     <string name="regional_band_entry_united_states">美國</string>
     <string name="regional_band_entry_user_defined">使用者定義的頻段</string>
+    <string name="regional_band_summary_north_america">北美（87.5 - 108.0 MHz，200 kHz 步進）</string>
+    <string name="regional_band_summary_europe">歐洲（87.5 - 108.0 MHz，100 kHz 步進）</string>
+    <string name="regional_band_summary_japan">日本（76.0 - 90.0 MHz，100 kHz 步進）</string>
+    <string name="regional_band_summary_japan_wide">日本（寬頻）（90.0 - 108.0 MHz，50 kHz 步進）</string>
+    <string name="regional_band_summary_australia">澳洲（87.7 - 108.0 MHz，100 kHz 步進）</string>
+    <string name="regional_band_summary_austria">奧地利（87.5 - 108.0 MHz，50 kHz 步進）</string>
+    <string name="regional_band_summary_belgium">比利時（87.5 - 108.0 MHz，100 kHz 步進）</string>
+    <string name="regional_band_summary_brazil">巴西（87.5 - 108.0 MHz，200 kHz 步進）</string>
+    <string name="regional_band_summary_china">中國（87.0 - 108.0 MHz，100 kHz 步進）</string>
+    <string name="regional_band_summary_czech_republic">捷克共和國（87.5 - 108.0 MHz，100 kHz 步進）</string>
+    <string name="regional_band_summary_denmark">丹麥（87.5 - 108.0 MHz，50 kHz 步進）</string>
+    <string name="regional_band_summary_finland">芬蘭（87.5 - 108.0 MHz，100 kHz 步進）</string>
+    <string name="regional_band_summary_france">法國（87.5 - 108.0 MHz，100 kHz 步進）</string>
+    <string name="regional_band_summary_germany">德國（87.5 - 108.0 MHz，50 kHz 步進）</string>
+    <string name="regional_band_summary_greece">希臘（87.5 - 108.0 MHz，50 kHz 步進）</string>
+    <string name="regional_band_summary_hong_kong">香港（87.5 - 108.0 MHz，100 kHz 步進）</string>
+    <string name="regional_band_summary_india">印度（87.5 - 108.0 MHz，100 kHz 步進）</string>
+    <string name="regional_band_summary_indonesia">印尼（87.5 - 108.0 MHz，100 kHz 步進）</string>
+    <string name="regional_band_summary_ireland">愛爾蘭（87.5 - 108.0 MHz，50 kHz 步進）</string>
+    <string name="regional_band_summary_italy">意大利（87.5 - 108.0 MHz，50 kHz 步進）</string>
+    <string name="regional_band_summary_korea">韓國（87.5 - 108.0 MHz，200 kHz 步進）</string>
+    <string name="regional_band_summary_mexico">墨西哥（88.1 - 107.9 MHz，200 kHz 步進）</string>
+    <string name="regional_band_summary_netherlands">荷蘭（87.5 - 108.0 MHz，100 kHz 步進）</string>
+    <string name="regional_band_summary_new_zealand">紐西蘭（88.0 - 107.0 MHz，100 kHz 步進）</string>
+    <string name="regional_band_summary_norway">挪威（87.5 - 108.0 MHz，100 kHz 步進）</string>
+    <string name="regional_band_summary_poland">波蘭（87.5 - 108.0 MHz，100 kHz 步進）</string>
+    <string name="regional_band_summary_portugal">葡萄牙（87.5 - 108.0 MHz，50 kHz 步進）</string>
+    <string name="regional_band_summary_russia">俄羅斯（87.5 - 108.0 MHz，100 kHz 步進）</string>
+    <string name="regional_band_summary_singapore">新加坡（88.0 - 108.0 MHz，100 kHz 步進）</string>
+    <string name="regional_band_summary_slovakia">斯洛伐克（87.5 - 108.0 MHz，100 kHz 步進）</string>
+    <string name="regional_band_summary_spain">西班牙（87.5 - 108.0 MHz，100 kHz 步進）</string>
+    <string name="regional_band_summary_switzerland">瑞士（87.5 - 108.0 MHz，100 kHz 步進）</string>
+    <string name="regional_band_summary_sweden">瑞典（87.5 - 108.0 MHz，100 kHz 步進）</string>
+    <string name="regional_band_summary_taiwan">臺灣（87.5 - 108.0 MHz，100 kHz 步進）</string>
+    <string name="regional_band_summary_turkey">土耳其（87.5 - 108.0 MHz，100 kHz 步進）</string>
+    <string name="regional_band_summary_united_kingdom">英國（87.5 - 108.0 MHz，100 kHz 步進）</string>
+    <string name="regional_band_summary_united_states">美國（88.1 - 107.9 MHz 內 200 kHz 步進）</string>
     <string name="regional_band_summary_user_defined">使用者定義的頻段</string>
     <string name="aud_output_mode">音訊輸出模式</string>
     <string name="audio_type_stereo">立體聲</string>
@@ -107,6 +144,7 @@
     <string name="settings_revert_defaults_summary">重設所有設定</string>
     <string name="settings_revert_confirm_title">確定重設</string>
     <string name="settings_revert_confirm_msg">將會清除所有應用程式設定，包括已儲存的預設值。是否繼續？</string>
+    <string name="preparing_sd">正在準備 SD 卡\u2026</string>
     <string name="access_sd_fail">無法存取 SD 卡。</string>
     <string name="spaceIsLow_content">您的 SD 卡儲存空間用完，更改質量設定或刪除一些其他的檔案以釋放空間。</string>
     <string name="menu_scan_for_preset">掃描預設</string>
@@ -120,11 +158,12 @@
     <string name="fm_cmd_failed_msg">FM 操作失敗。如果問題仍然存在，請關閉 FM 及重新開啟。</string>
     <string name="fm_cmd_failed_msg_hdmi">FM 操作失敗。不支援 FM 和 HDMI 的並行。</string>
     <string name="fm_cmd_failed_call_on">FM 操作失敗。通話期間不允許 FM 音頻。</string>
+    <string name="audio_db_title_format"><xliff:g id="format">yyyy-MM-dd HH:mm:ss</xliff:g></string>
     <string name="audio_db_artist_name">我的 FM 錄音</string>
     <string name="audio_db_album_name">FM 錄音</string>
     <string name="audio_db_playlist_name">FM 錄音</string>
     <string name="station_name">電台：</string>
-    <string name="station_exists">此頻率已存在!</string>
+    <string name="station_exists">此頻率已存在！</string>
     <string name="station_list_delete_station">刪除：<xliff:g id="name">%s</xliff:g></string>
     <string name="station_list_delete_station_prompt">是否確定要刪除「<xliff:g id="name">%s</xliff:g>」？</string>
     <string name="station_name_empty">電台名字不能為空，請新重輸入</string>
@@ -134,6 +173,7 @@
     <string name="usr_def_band_max">最高頻率 (MHz)</string>
     <string name="chanl_spacing">頻道間距</string>
     <string name="set">設定</string>
+    <string name="user_defind_band_msg">輸入 76.0 MHz 至 108.0 MHz 間的頻率，並需以最少一個頻道間隔，最高與最低頻率之間最少步進單位為 100 kHz</string>
     <string name="save_record_file">FM 錄音已儲存到 \'<xliff:g id="record_file">%1$s</xliff:g>\'</string>
     <string name="fm_search_no_results">找不到相容的電台</string>
     <string name="typ_All_stations">所有電台</string>
@@ -145,4 +185,5 @@
     <string name="typ_Sport">體育</string>
     <string name="typ_Travel">旅遊</string>
     <string name="typ_Weather">天氣</string>
+    <string name="typ_Top_40">前 40</string>
 </resources>
